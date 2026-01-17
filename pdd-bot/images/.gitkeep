@@ -1,0 +1,3 @@
+# This file ensures the images directory is tracked by git
+# Add your PDD question images here with naming format: {ticketNumber}_{questionNumber}.{ext}
+# Example: 1_1.jpg, 1_2.png, 2_5.jpg, etc.
