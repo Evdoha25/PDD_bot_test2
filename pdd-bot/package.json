@@ -1,0 +1,28 @@
+{
+  "name": "pdd-practice-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for practicing Russian driving theory exam (PDD)",
+  "main": "cluster.js",
+  "scripts": {
+    "start": "node cluster.js",
+    "dev": "node bot.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "pdd",
+    "driving",
+    "exam",
+    "practice"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
